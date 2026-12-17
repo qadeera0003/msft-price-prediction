@@ -1,0 +1,7 @@
+Model,MAE,RMSE,R2
+Naive (P_t+1 = P_t),4.478,6.52,0.983
+"Linear regression (MA20, MA50)",11.47,15.226,0.91
+Linear regression (4 features),5.937,8.233,0.974
+Random forest default (4 features),42.495,50.704,-0.0
+Random forest tuned (4 features),42.213,50.478,0.009
+"Random forest tuned (MA20, MA50)",53.871,62.103,-0.5
